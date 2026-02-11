@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>HP Takeout Checker</title>
+
+<!-- URUTAN SCRIPT PENTING -->
+<script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tmcw/togeojson@6.0.0/dist/togeojson.umd.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+
+<style>
+body { font-family: Arial; padding:20px }
+button { margin-top:10px }
+table { border-collapse: collapse; margin-top:15px }
+th,td { border:1px solid #ccc; padding:6px }
+th { background:#eee }
+</style>
+</head>
+
+<body>
+
+<h3>HP TAKEOUT CHECKER</h3>
+
+KMZ SURVEY:
+<input type="file" id="surveyKmz" accept=".kmz"><br><br>
+
+KMZ DESIGN (ada FAT_CODE):
+<input type="file" id="designKmz" accept=".kmz"><br><br>
+
+<button id="btnProcess">PROSES</button>
+<button id="btnCsv">DOWNLOAD CSV</button>
+
+<div id="summary"></div>
+<div id="table"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
